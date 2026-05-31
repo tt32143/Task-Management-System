@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4f8;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #666;
+}
+
+.task-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+input,
+textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #3498db;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2980b9;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+    justify-content: center;
+}
+
+.filters button {
+    background: #2ecc71;
+}
+
+.filters button:hover {
+    background: #27ae60;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.task {
+    background: #f9f9f9;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-left: 6px solid #3498db;
+    border-radius: 8px;
+}
+
+.task.completed {
+    border-left-color: #2ecc71;
+    opacity: 0.8;
+}
+
+.task h3 {
+    margin-bottom: 8px;
+}
+
+.task p {
+    margin-bottom: 6px;
+}
+
+.status {
+    font-weight: bold;
+}
+
+.task-buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+    flex-wrap: wrap;
+}
+
+.complete-btn {
+    background: #2ecc71;
+}
+
+.edit-btn {
+    background: #f39c12;
+}
+
+.delete-btn {
+    background: #e74c3c;
+}
+
+.complete-btn:hover {
+    background: #27ae60;
+}
+
+.edit-btn:hover {
+    background: #d68910;
+}
+
+.delete-btn:hover {
+    background: #c0392b;
+}
